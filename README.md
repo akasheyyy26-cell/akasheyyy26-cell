@@ -24,7 +24,10 @@ decision making — I don't just analyze data, I tell its story.
 ---
 
 ## 📊 Projects
-Processing
+🔹 [Zomato Restaurant Analysis](#) — Python + EDA  
+🔹 [E-commerce Sales Dashboard](#) — SQL + Power BI  
+🔹 [Employee Churn Prediction](#) — Python + ML  
+
 ---
 
 ## 📈 Currently
