@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey, I'm Akash Sasikumar! 👋
 
-<!--
-**akasheyyy26-cell/akasheyyy26-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year ECE Engineer → Aspiring Data Analyst  
+📍 India | 📫 Open to Internships & Entry-Level Data Roles
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+Electronics engineer with a passion for data.  
+I bridge the gap between hardware thinking and data-driven  
+decision making — I don't just analyze data, I tell its story.
+
+---
+
+## 🛠️ Skills & Tools
+
+| Category      | Tools                            |
+|---------------|----------------------------------|
+| Languages     | Python, SQL                      |
+| Visualization | Power BI, Tableau,               |
+| Data Handling | Pandas, NumPy, Excel             |
+| Other         | Git, Jupyter Notebook            |
+
+---
+
+## 📊 Projects
+Processing
+---
+
+## 📈 Currently
+- 🔨 Building my data analyst portfolio
+- 📚 Learning Machine Learning basics
+- 🎯 Targeting Data Analyst roles in 2026
+
+---
+
+## 🤝 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/akashsasikumar26)
+[![Email](https://img.shields.io/badge/Gmail-red?style=flat&logo=gmail)](mailto:akasheyyy26@gmail.com)
